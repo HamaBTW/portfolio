@@ -32,11 +32,29 @@
   min-height: 44px;
 }
 
-.nav__dot {
-  width: 9px;
-  height: 9px;
-  border-radius: 50%;
-  background: var(--signal);
+.nav__logo {
+  flex-shrink: 0;
+  color: var(--paper);
+  transition: transform var(--dur-base) var(--ease-out);
+}
+
+/* thin divider between the mark and the name */
+.nav__name {
+  padding-left: var(--s-3);
+  border-left: 1px solid var(--line-strong);
+  line-height: 1;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .nav__mark:hover .nav__logo {
+    transform: translateY(-1px);
+  }
+}
+
+@media (max-width: 380px) {
+  .nav__name {
+    display: none;
+  }
 }
 
 .nav__links {

@@ -3,6 +3,7 @@ import { useState } from 'react'
 import { profile } from '../data/content'
 import { useClock } from '../hooks/useClock'
 import { EASE_OUT, openPalette } from '../lib/motion'
+import { Logo } from './Logo'
 import './Nav.css'
 
 const links = [
@@ -34,8 +35,8 @@ export function Nav() {
     >
       <div className="nav__inner container">
         <a href="#top" className="nav__mark" aria-label={`${profile.name} — back to top`}>
-          <span className="nav__dot" aria-hidden />
-          <span>{profile.name}</span>
+          <Logo size={18} className="nav__logo" />
+          <span className="nav__name">{profile.name}</span>
         </a>
 
         <nav aria-label="Primary" className="nav__links">
