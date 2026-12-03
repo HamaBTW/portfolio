@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="222 222 580 580">
+  <!-- "MA." mark, cropped tight so it stays readable at 16px -->
+  <rect x="222" y="222" width="580" height="580" rx="116" fill="#0B0B0A"/>
+  <g fill="#EDEBE4">
+    <polygon points="268,380 323,380 387,518 451,380 504,380 504,484 456,612 456,482 402,584 372,584 318,482 318,644 268,644"/>
+    <path fill-rule="evenodd" d="M556,380 L612,380 L707,644 L654,644 L634,583 L534,583 L514,644 L461,644 Z M584,436 L548,542 L620,542 Z"/>
+  </g>
+  <circle cx="736" cy="624" r="21" fill="#FF5A1F"/>
+</svg>
